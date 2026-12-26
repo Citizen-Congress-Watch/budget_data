@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T17:27:35.588Z",
+  "generatedAt": "2026-12-26T17:55:12.372Z",
   "totalYears": 3,
-  "totalRecords": 14948,
+  "totalRecords": 15640,
   "maxRecords": 500000,
   "batchSize": 1000,
   "where": {
